@@ -1,6 +1,10 @@
-Welcome to the luwang wiki!
+**### ### 微信用户和QQ用户请复制到浏览器访问！**
 
-建议保存该网址https://github.com/allakss/luwang/
+### 永久找回网址页面  https://github.com/allakss/luwang/
 
-我们的网址1   http://www.lu189.com
-我们的网址2   http://www.lu187.com
+
+### 我们的网址1   http://www.lu189.com
+### 我们的网址2   http://www.lu187.com
+
+
+### 重要提示：一定记得收藏本页面，方便找到回利来资源站的路！
